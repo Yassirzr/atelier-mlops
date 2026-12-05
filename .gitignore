@@ -4,4 +4,3 @@ venv/
 .venv/
 mlruns/
 mlflow.db
-models/
